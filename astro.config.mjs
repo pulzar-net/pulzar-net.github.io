@@ -13,7 +13,7 @@ export default defineConfig({
 		starlight({
 			title: 'oss.pulzr.net',
 			description: 'The gateway OS, radio stacks, device libraries and tools under Pulzr, in the open.',
-			plugins: pulzarPlugins({ project: 'pulzar-net.github.io', siteDir: '.' }),
+			plugins: pulzarPlugins({ project: 'pulzar-net.github.io', name: 'Open Source' }),
 			sidebar: [],
 		}),
 	],
